@@ -1,0 +1,14 @@
+fastapi[standard]
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+yt-dlp
+ffmpeg-python
+openai
+reportlab
+python-jose[cryptography]
+python-multipart
+httpx
+pytest
